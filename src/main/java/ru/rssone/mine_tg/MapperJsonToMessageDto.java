@@ -13,9 +13,9 @@ public class MapperJsonToMessageDto {
         try{
             ObjectMapper mapper = new ObjectMapper();
             JsonNode tree = mapper.readTree(json.body());
-            messageDto.setNameAuthor(tree.findValue("first_name").toString());
-            messageDto.setSonameAuthor(tree.findValue("last_name").toString());
-            messageDto.setMessage(tree.findValue("text").toString());
+            messageDto.setNameAuthor(tree.findValue("first_name").asText());
+            messageDto.setSonameAuthor(tree.findValue("last_name").asText());
+            messageDto.setMessage(tree.findValue("text").asText());
         } catch (Exception e ){
             e.printStackTrace();
         }

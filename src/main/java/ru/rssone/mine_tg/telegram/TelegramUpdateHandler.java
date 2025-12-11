@@ -17,4 +17,3 @@ public class TelegramUpdateHandler {
     }
 
 }
-//РЕШАЕТ, что делать с каждым входящим сообщением
